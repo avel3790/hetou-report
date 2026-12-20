@@ -1,0 +1,170 @@
+/*Copyright 2018 The Ma Shan Zheng Project Authors (https://github.com/googlefonts/mashanzheng)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face{font-family:brush;src:url(calligraphy.ttf) format('truetype');font-display:swap}
+*{box-sizing:border-box}
+html{--paper:#f6f3ea;--ink:#182f2e;--mute:#526461;--red:#b33b26;--hair:#c6cbc1;--s0:#225b58;--s1:#c54b2e;--s2:#cca057;scroll-padding-top:72px;color-scheme:light}
+html.dark{--paper:#102523;--ink:#f6edda;--mute:#b3c5bb;--red:#ff906a;--hair:#415855;--s0:#7dbab2;--s1:#ff916b;--s2:#e5c579;color-scheme:dark}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.95 "PingFang SC","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}button,summary{cursor:pointer;color:inherit}button{background:none;border:0;font:inherit}
+nav,nav div,.cover,.metrics,figcaption,.bar>div,.legend>div,.people{display:flex;align-items:center}
+nav{position:sticky;z-index:4;top:0;justify-content:space-between;background:var(--paper);border-bottom:1px solid var(--hair);height:68px;padding-inline:max(6vw,(100vw - 1310px)/2);font-size:14px}
+nav>a{font:26px brush,serif}nav div{gap:clamp(14px,3.1vw,54px)}nav button{padding:0 0 0 22px;border-left:1px solid var(--hair)}
+a:hover,button:hover,nav a[aria-current],summary:hover,small{color:var(--red)}
+header,main,footer{width:min(88%,1310px);margin:auto}
+header{min-height:calc(96svh - 68px);display:flex;flex-direction:column;justify-content:center;padding:4vh 0}
+.cover{position:relative;flex:1;min-height:470px}
+.cover>div{width:49%;z-index:1}.etch{position:absolute;right:-2%;width:61%;color:var(--ink)}
+small,aside{font:14px/1.75 "Microsoft YaHei",sans-serif;letter-spacing:.09em}aside{color:var(--mute);letter-spacing:0;margin-top:12px}
+h1,h2{font:400 clamp(74px,8.7vw,137px)/1.14 brush,serif;margin:22px 0;letter-spacing:.03em}
+h1 span{display:block;font:500 clamp(19px,2vw,30px)/1.55 SimSun,serif;letter-spacing:.34em;margin-top:14px}
+.cover p{font-size:16px;color:var(--mute)}.cta{display:inline-block;color:var(--red);border-bottom:1px solid;padding:0 0 5px;margin-top:20px;font-size:15px}
+.metrics{border-top:1px solid var(--hair);padding:26px 0 12px}.metrics>div{flex:1}.metrics>div+div{padding-left:6%;border-left:1px solid var(--hair)}
+.big{font:clamp(38px,4.5vw,70px)/1.08 Georgia,serif}.metrics label{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+section{display:grid;grid-template-columns:36% 54%;justify-content:space-between;align-items:start;padding:clamp(74px,9vw,152px) 0;border-top:1px solid var(--hair)}
+.lead{position:sticky;top:clamp(92px,15vh,166px)}h2{font-size:clamp(44px,4.8vw,76px);margin:32px 0;line-height:1.23}.ask{color:var(--red);margin-bottom:28px}
+figure{margin:0 0 clamp(72px,10vh,130px);break-inside:avoid}figcaption{gap:18px;font-size:clamp(20px,1.7vw,28px);font-weight:600;line-height:1.45;margin-bottom:34px}figcaption small{white-space:nowrap}
+.bar{margin:22px 0}.bar>div,.legend>div{justify-content:space-between}.bar strong,.legend strong{font:26px Georgia,serif;white-space:nowrap}.rail{background:var(--hair);height:9px;margin-top:7px}.rail i{background:var(--s0);height:100%}.bar:hover i{background:var(--red)}
+figure p{font-size:16px;color:var(--mute);margin-top:32px}details{font-size:14px;color:var(--mute);border-top:1px solid var(--hair);padding:11px 0}summary{color:var(--ink)}details>div{padding:5px 0}
+.mix{display:grid;grid-template-columns:42% 1fr;align-items:center;gap:5%}.mix svg,.line{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--ink);font:16px sans-serif;text-anchor:middle}.total{font:44px Georgia,serif}.value{font:23px Georgia,serif;fill:var(--red)}.legend>div{padding:14px 0;border-bottom:1px solid var(--hair);display:grid;grid-template-columns:1fr auto;line-height:1.6}.legend span{font-size:15px}.legend span:before{content:'';display:inline-block;width:10px;height:10px;background:var(--mark);margin-right:9px}.legend b{grid-row:2;color:var(--mute);font-size:14px;font-weight:400;margin-left:19px}.legend strong{grid-row:1/3;grid-column:2}
+article h3{color:var(--red);font-size:20px;margin:38px 0 12px}article p{margin:12px 0}.original{font:clamp(18px,1.52vw,23px)/2.03 SimSun,"Songti SC",serif;margin:0 0 34px}
+footer{border-top:1px solid var(--hair);padding:90px 0;text-align:center}footer h2{font:600 clamp(30px,3.5vw,50px)/1.4 "Microsoft YaHei",sans-serif;margin:24px 0 0}footer h3{font-size:22px;font-weight:400;margin:5px}footer p,footer a{font-size:15px;color:var(--mute)}
+.people{margin:38px 0;align-items:stretch;gap:3%}.people div{padding:28px 0;border-block:1px solid var(--hair);flex:1;font-size:15px;color:var(--mute)}.people b{display:block;font-size:clamp(28px,2.8vw,42px);color:var(--ink);font-weight:500}
+@media(max-height:760px){.lead{position:static}}
+@media(max-width:960px){.mix{grid-template-columns:1fr;gap:0}.ring{max-width:238px;margin:auto}.legend>div{display:flex}.legend b{margin:0 10px 0 auto}.cover p{max-width:18em}.metrics label{font-size:13px}.bar{font-size:15px}}
+@media(max-width:760px){nav{padding:0 5%;height:56px;font-size:12px}nav div{gap:3.2vw}nav button{padding-left:2.5vw}nav>a{font-size:19px}header,main,footer{width:89%}.cover{display:block;min-height:0}.cover>div{width:100%}.cover p{font-size:14px;max-width:none;margin:10px 0}.cta{display:none}.etch{position:relative;width:100%;right:0;max-height:37svh;margin:-10px 0 -6px}header{min-height:0;padding-top:7vh}h1{font-size:18vw;margin:12px 0}h1 span{margin-top:6px}.metrics{align-items:start;padding:18px 0 0}.metrics>div+div{padding-left:3%}.metrics>div:first-child{flex:1.4}.metrics{font-size:12px}.metrics label{font-size:11px;line-height:1.6}.big{font-size:7vw}section{display:block;padding:62px 0}.lead{position:static;margin-bottom:48px}h2{font-size:12vw;margin:20px 0}.lead p,article p{font-size:16px}figcaption{margin-bottom:20px}.bar strong,.legend strong{font-size:21px}figure p{font-size:15px}.people{display:block}.people div{border-bottom:0;padding:16px 0}.line text{font-size:20px}.line .value{font-size:25px}.original{font-size:17px}.legend span{font-size:14px}}
+@media(max-width:365px){nav>a{display:none}nav div{width:100%;justify-content:space-between}}
+@media print{nav,.cta,details{display:none}.lead{position:static}section{display:block;break-before:page}*{print-color-adjust:exact}}
+
+
+.vista{position:relative;width:100%;pointer-events:none;aspect-ratio:18/9.65;isolation:isolate}
+.cover>.vista{position:absolute;right:-2%;width:61%;aspect-ratio:20/13.56;z-index:0}
+.vista canvas,.vista .etch{display:block;width:100%;height:100%;position:absolute;inset:0;max-height:none;margin:0}
+.vista canvas{opacity:0;transition:opacity .48s ease-out}
+.vista.ready canvas{opacity:1}
+.vista.ready .etch{visibility:hidden}
+.lead .vista{max-width:450px;margin:20px auto 0}
+.lead .unavailable{display:none}
+#end .lead .vista{margin-top:32px}
+@media(min-width:761px){
+.lead{top:clamp(78px,10vh,135px)}
+.lead h2{margin:20px 0}.lead p{margin:12px 0}.lead aside{margin-top:7px}
+.lead .vista{width:min(100%,48vh)}
+}
+@media(min-width:761px) and (max-height:885px){
+.lead{top:78px}.lead h2{font-size:clamp(42px,4.1vw,58px);margin:12px 0}.lead p{font-size:16px;line-height:1.75}.lead .vista{width:min(92%,39vh);margin-top:8px}
+}
+@media(max-height:760px) and (min-width:761px){.lead{position:static}.lead .vista{width:100%}}
+@media(max-width:760px){.cover>.vista{position:relative;width:100%;right:auto;max-width:55svh;margin:0 auto}.lead .vista{max-width:360px;margin:15px auto 0}#end .lead{margin-bottom:26px}}
+@media(prefers-reduced-motion:reduce){.vista canvas{transition:none}}
+@media print{.lead .vista{display:none}.cover .vista canvas{display:none}.cover .vista .etch{visibility:visible}}
+body{isolation:isolate}
+.river{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;color:var(--ink);background:linear-gradient(180deg,color-mix(in srgb,var(--s2) 8%,transparent),transparent 60%)}
+.river:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 43% 55% at var(--focus) var(--level),transparent 35%,color-mix(in srgb,var(--paper) 40%,transparent) 66%,color-mix(in srgb,var(--paper) 87%,transparent) 100%);z-index:3}
+.river i{position:absolute;width:min(19vw,28vh);aspect-ratio:1;border-radius:50%;background:linear-gradient(var(--red),color-mix(in srgb,var(--red) 48%,transparent));opacity:.83}
+.hills{position:absolute;width:142%;height:93%;bottom:calc(100% - var(--level) - 8vh)}
+.water9{position:absolute;inset:var(--level) 0 0;background:linear-gradient(transparent,var(--paper)),repeating-linear-gradient(179.7deg,transparent 0 8px,color-mix(in srgb,var(--s0) 7%,transparent) 9px,transparent 10px 16px),linear-gradient(90deg,transparent,color-mix(in srgb,var(--s0) 11%,transparent),transparent)}
+.river .vista{position:absolute;inset:0 auto auto 0;max-width:none;opacity:0}
+.river .vista[data-file="canal.glb"]{aspect-ratio:20/13.56}
+.skiff{position:absolute;top:0;left:0;width:clamp(68px,9vw,156px);z-index:2}
+section{border:0}
+article,.metrics,.lead,.cover{ text-shadow:0 1px 4px var(--paper)}
+article{background:color-mix(in srgb,var(--paper) 56%,transparent);box-shadow:0 0 42px 24px color-mix(in srgb,var(--paper) 56%,transparent)}
+@media(min-width:761px){.lead{position:sticky;top:10vh}.lead p,.lead aside{background:color-mix(in srgb,var(--paper) 72%,transparent);box-shadow:0 0 20px 10px color-mix(in srgb,var(--paper) 72%,transparent)}}
+@media(max-width:760px){.cover,.lead{padding-bottom:min(64vw,36vh)}.river:after{background:linear-gradient(var(--paper),transparent 75%,color-mix(in srgb,var(--paper) 50%,transparent))}.river i{width:31vw}.hills{opacity:.56;width:170%}article,.metrics{background:color-mix(in srgb,var(--paper) 93%,transparent);box-shadow:0 0 20px 18px color-mix(in srgb,var(--paper) 93%,transparent)}}
+@media print{.river{display:none}.cover,.lead{padding:0}}
+@media(min-width:761px){.lead{align-self:start;top:min(10vh,calc(47vh - 395px));background:color-mix(in srgb,var(--paper) 94%,transparent);box-shadow:0 0 30px 20px color-mix(in srgb,var(--paper) 94%,transparent)}.lead p,.lead aside{background:none;box-shadow:none}}
+@media(min-width:761px) and (max-height:820px){.lead{position:static}}
+@media(max-width:760px){.lead,.cover{background:linear-gradient(var(--paper) 35%,color-mix(in srgb,var(--paper) 85%,transparent) calc(100% - min(64vw,36vh)),transparent calc(100% - min(52vw,28vh)))}}
